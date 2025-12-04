@@ -1,0 +1,30 @@
+{
+  "name": "copy-of-billkhata",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:all": "concurrently \"npm run dev\" \"cd server && npm run dev\"",
+    "build": "vite build",
+    "build:all": "npm run build",
+    "preview": "vite preview",
+    "start:all": "concurrently \"npm run preview\" \"cd server && npm start\"",
+    "vercel-build": "npm run build"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.20.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.1.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
